@@ -146,12 +146,6 @@ select:focus {
   align-items: center;
 }
 
-@media (max-width: 540px) {
-  .author-row {
-    grid-template-columns: 1fr 1fr auto;
-  }
-}
-
 .btn-remove {
   padding: 0.45rem 0.7rem;
   border: 1px solid var(--border);
