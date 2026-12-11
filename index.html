@@ -30,14 +30,12 @@
           <input type="text" id="year" name="year" placeholder="e.g., 2026 (leave blank if none)" />
         </div>
 
-        <div class="field">
-          <label for="lastName">Author Last Name</label>
-          <input type="text" id="lastName" name="lastName" placeholder="e.g., Smith" />
-        </div>
-
-        <div class="field">
-          <label for="firstName">Author First Name</label>
-          <input type="text" id="firstName" name="firstName" placeholder="e.g., John" />
+        <div class="field full">
+          <div class="authors-header">
+            <label>Authors</label>
+            <button type="button" class="btn btn-sm" id="add-author-btn">+ Add Author</button>
+          </div>
+          <div id="authors-list" class="authors-list"></div>
         </div>
 
         <div class="field full">

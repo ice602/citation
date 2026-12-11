@@ -6,6 +6,7 @@
   --border: #e2e8f0;
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
+  --danger: #ef4444;
 }
 
 * {
@@ -117,12 +118,59 @@ select {
   border-radius: 6px;
   font-size: 0.95rem;
   font-family: inherit;
+  width: 100%;
 }
 
 input:focus,
 select:focus {
   outline: none;
   border-color: var(--primary);
+}
+
+.authors-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.authors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.author-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+@media (max-width: 540px) {
+  .author-row {
+    grid-template-columns: 1fr 1fr auto;
+  }
+}
+
+.btn-remove {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.btn-remove:hover:not(:disabled) {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.btn-remove:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
 }
 
 .result-box {
@@ -132,7 +180,7 @@ select:focus {
   font-size: 1rem;
   overflow-wrap: break-word;
   min-height: 3.5rem;
-  text-indent: -1.25rem; /* Standard hanging indent */
+  text-indent: -1.25rem;
 }
 
 .actions {
@@ -150,6 +198,11 @@ select:focus {
   font-size: 0.875rem;
   font-weight: 600;
   cursor: pointer;
+}
+
+.btn-sm {
+  padding: 0.3rem 0.65rem;
+  font-size: 0.8rem;
 }
 
 .btn-primary {
