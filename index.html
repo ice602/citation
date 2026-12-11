@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Citation Generator (APA · MLA · Chicago)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Citation Generator</h1>
+      <p>Quickly generate citations in APA, MLA, and Chicago formats.</p>
+    </header>
+
+    <main class="card">
+      <div class="tabs" id="style-tabs"></div>
+
+      <form id="citation-form" class="grid" autocomplete="off">
+        <div class="field">
+          <label for="sourceType">Source Type</label>
+          <select id="sourceType" name="sourceType">
+            <option value="website">Website / Online Article</option>
+            <option value="book">Book</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="year">Publication Year</label>
+          <input type="text" id="year" name="year" placeholder="e.g., 2026 (leave blank if none)" />
+        </div>
+
+        <div class="field">
+          <label for="lastName">Author Last Name</label>
+          <input type="text" id="lastName" name="lastName" placeholder="e.g., Smith" />
+        </div>
+
+        <div class="field">
+          <label for="firstName">Author First Name</label>
+          <input type="text" id="firstName" name="firstName" placeholder="e.g., John" />
+        </div>
+
+        <div class="field full">
+          <label for="title">Title (Article or Book Title)</label>
+          <input type="text" id="title" name="title" placeholder="e.g., Principles of Modern Software Design" />
+        </div>
+
+        <div class="field">
+          <label for="publisher" id="publisher-label">Website / Publication Name</label>
+          <input type="text" id="publisher" name="publisher" placeholder="e.g., Tech Blog or O'Reilly Media" />
+        </div>
+
+        <div class="field" id="url-field">
+          <label for="url">URL</label>
+          <input type="url" id="url" name="url" placeholder="https://example.com" />
+        </div>
+      </form>
+    </main>
+
+    <section class="card">
+      <label class="result-label">Generated Citation</label>
+      <div class="result-box" id="output">Enter source details above to generate a citation.</div>
+      <div class="actions">
+        <button type="button" class="btn" id="reset-btn">Reset</button>
+        <button type="button" class="btn btn-primary" id="copy-btn">Copy</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
